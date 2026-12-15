@@ -3,7 +3,7 @@
         <nav className="w-full bg-white">
             <div className="flex items-center justify-between px-16 py-4">
                 <div className = "font-bold text-3xl text-[#174F46]">
-                    VFeed.
+                    VFeed.com
                 </div>
 
                 <div className=" flex gap-8 text-gray-700">
