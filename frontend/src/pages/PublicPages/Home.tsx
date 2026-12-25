@@ -36,6 +36,7 @@ function Work() {
               <Zap size={20} className="text-[#D5B98C]" />
               <p>Fast local delivery</p>
               <h1>hiiiiooooooooooooooo</h1>
+              <h1>hiiiiooooooooooooooo</h1>
             </div>
 
             <div className="flex items-center gap-2">
