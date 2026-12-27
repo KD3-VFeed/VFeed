@@ -1,0 +1,13 @@
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\HotReload\browser-tools-key.public.json
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\HotReload\browser-tools-key.private.json
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\rpswa.dswa.cache.json
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\OneDrive\Desktop\Vfeed\backend\vfeed-backend\vfeed-backend\vfeed-backend\obj\Debug\net11.0\vfeed-backend.sourcelink.json
