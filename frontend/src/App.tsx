@@ -1,6 +1,7 @@
 //import { Home } from "lucide-react"
 import Navbar from "./components/Customer/NavBar"
 import Home from "./pages/PublicPages/Home"  
+import Footer from "./components/Customer/HomeFooter" 
 import { Routes, Route } from "react-router-dom"
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
         <>
             <Navbar/>
             <Home/>
+            <Footer/>
             <Routes>
             </Routes>
         </>
@@ -15,3 +17,6 @@ function App() {
 }
 
 export default App
+
+
+
